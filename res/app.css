@@ -1,0 +1,241 @@
+@font-face{
+    font-family: 'reg';
+     src:url('reg.ttf');
+}
+@font-face{
+    font-family: 'light';
+    src:url('light.ttf');
+}
+
+*{
+    outline:none;
+    overflow:auto;
+    max-width:100%;
+    box-sizing: border-box;
+    font-family: 'reg', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    margin:0;
+}
+
+.mobile{
+    display:none;
+}
+
+
+
+header{
+    display:flex;
+    align-items:center;
+    padding:20px;
+}
+
+header .right{
+    text-align:right;
+    flex:1;
+}
+
+header .left img.pc{
+    width:160px;
+}
+
+header .left img.mobile{
+    width:45px;
+}
+
+
+header .right .links{
+    display:inline-flex;
+    align-items:center;
+    font-weight:500;
+    gap:30px;
+    font-size:14px;
+}
+
+header .right img.mobile{
+    width:50px;
+}
+
+button{
+    border-radius:50px;
+    color:white;
+    border:none;
+    background:#332ef2;
+    font-size:15px;
+    padding:10px 20px;
+    font-weight:500;
+    cursor:pointer;
+}
+
+
+@media (max-width:800px){
+    .mobile{display:inline-block;}
+    .pc{display:none;}
+    header .links span{display:none;}
+    header .links button{display:none;}
+}
+
+
+main{
+    text-align:center;
+    padding:15px;
+}
+
+main .holder{
+    width:1200px;
+    display:inline-block;
+    text-align:left;
+}
+
+.path{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:40px;
+    margin-bottom:20px;
+    font-size:13px;
+    color:gray;
+}
+
+.title{
+    font-weight:600;
+    font-size:28px;
+}
+
+.text{
+    margin:20px 0;
+}
+
+
+.modal *{
+    overflow:auto;
+}
+
+.modal{
+    position:fixed;
+    display:none;
+    top:0;
+    left:0;
+    background:rgba(0,0,0,.9);
+    padding:10px;
+    height:100%;
+    width:100%;
+    text-align:center;
+}
+
+.form{
+    background:white;
+    width:670px;
+    display:inline-block;
+    text-align:left;
+    padding:30px;
+    border-radius:6px;
+    margin:60px 0;
+}
+
+.col{
+    margin:20px 0;
+}
+
+label{
+    font-size:14px;
+    margin:6px 0;
+    display:block;
+}
+.sector{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+select {
+    width:100%;
+    padding:10px;
+    height:40px;
+    background:white;
+    border-radius:50px;
+    color:#1e1e1e;
+    border:1px solid #cecece;
+}
+
+.sector input{
+    width:120px;
+    border:1px solid #cecece;
+    padding:10px;
+    flex: 1 10px;
+    border-radius:50px;
+}
+
+
+
+.form .logo{
+    text-align:center;
+}
+
+.form .logo img{
+    width:50px;
+}
+
+.form .title{
+    margin:20px 0;
+    text-align:center;
+}
+
+.form .text{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+
+.form {
+    position:relative;
+}
+.form .close{
+    position:absolute;
+    right:15px;
+    top:10px;
+}
+
+.form .close button{
+    background:none;
+    color:#000000;
+    font-size:28px;
+    padding:0;
+}
+
+@media (max-width:600px){
+    .modal{padding:0;}
+    .form{margin:0;}
+}
+
+
+.row{
+    display:flex;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.row .left{
+    flex:1;
+}
+
+.right img{
+    width:500px;
+}
+
+@media (max-width:950px){
+    .row{flex-direction:column;}
+    .row .right{text-align:center;}
+}
+
+.terms{
+    font-size:12px;
+    text-align:center;
+    color:gray;
+}
+
+a{
+    color:#000000;
+    text-decoration:none;
+}
